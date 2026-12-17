@@ -2,9 +2,15 @@
 
 做完一组，点一下就能记下成绩并开始休息计时。训练计划、训练记录、饮食和体重保存在手机上。免费、无广告，第一次打开就能开始训练。
 
-**Android 预发布版 v0.0.4**　[下载安装包 · 77.2 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.4/TouchIron-v0.0.4-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.4)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.4/SHA256SUMS.txt)
+**Android 预发布版 v0.0.5**　[下载安装包 · 77.2 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.5/TouchIron-v0.0.5-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.5)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.5/SHA256SUMS.txt)
 
-## v0.0.4 更新
+## v0.0.5 更新
+
+- **给备份加密**　在「我的 → 备份与恢复」选择加密导出。每份文件都有独立恢复码，请和文件分开保存。丢失恢复码后无法解密。
+- **换机时带上个人档案**　加密导出时可勾选个人档案。恢复前先核对差异，合并时保留本机已有档案。未带档案的旧文件覆盖恢复时，也会保留本机档案。
+- **兼容旧文件**　新版 iOS 和 Android 支持互相恢复加密的 `.ltbackup`，仍可读取旧版明文备份。微信小程序使用独立的 `.tiwx` 文件。
+
+## 训练和记录
 
 - **器械有人用时，直接换动作**　训练中可以换掉剩余组，已完成组保留在原动作下。临时替换不会改写原计划。
 - **调整动作顺序**　拖动手柄或直接选择目标位置。超级组可以整组移动，也能单独调整组内顺序。
@@ -39,15 +45,15 @@
 
 1. 支持 Android 8.0 及以上。用手机打开上方安装包链接，下载后点击 APK 安装。系统如需授权，请仅允许你信任的下载来源。
 2. 已安装「撸铁预览版」的用户可以直接覆盖安装，建议先到「我的 → 备份与恢复」导出备份。请勿卸载旧版或清除数据。早期调试版「撸铁」可以与预览版并排安装，数据相互独立。跨应用迁移时请先在旧版导出备份，再到预览版核对差异并选择「合并恢复」。
-3. **个人档案和诊断日志不会随备份迁移**。卸载或清除应用数据前请先保留需要的内容。预览版的本地诊断默认关闭。
+3. **明文备份不含个人档案，但仍包含私人记录**。请妥善保管。诊断日志不会随备份迁移。预览版的本地诊断默认关闭。
 4. 当前为体验版本。锁屏提醒、不同手机的相机识别和连续多日记录仍在验证中。营养数据为估算值。
 
 ## 核对下载文件
 
-文件名为 `TouchIron-v0.0.4-android.apk`，SHA-256 如下。
+文件名为 `TouchIron-v0.0.5-android.apk`，SHA-256 如下。
 
 ```text
-027be5d4a967e65d2a6eae692a73a0c1048b4ea905d07ccad4147c716c2955fd
+02f80c6e4e9ac0f1fbe5199f8f3fe90988deacdd72ff48ead11fa2705768e583
 ```
 
 这个仓库仅提供 Android 安装包、校验信息和功能介绍。GitHub 自动生成的 Source code 压缩包只包含本页说明和配图。
