@@ -2,11 +2,20 @@
 
 做完一组，点一下就能记下成绩并开始休息计时。训练计划、训练记录、饮食和体重保存在手机上。免费、无广告，第一次打开就能开始训练。
 
-**Android 预发布版 v0.0.6**　[下载安装包 · 77.3 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.6/TouchIron-v0.0.6-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.6)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.6/SHA256SUMS.txt)
+**Android 预发布版 v0.0.7**　[下载安装包 · 77.35 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.7/TouchIron-v0.0.7-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.7)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.7/SHA256SUMS.txt)
 
-## v0.0.6 更新
+## v0.0.7 更新
 
-- **三端迁移**　在「我的 → 备份与恢复」导出加密 `.ltbackup`，可在支持此格式的 iPhone、Android 和「举铁有迹」微信小程序 v0.1.6 之间迁移。文件和恢复码请分开保管，丢失恢复码后无法解密。
+打开「训练 → 训练统计」，就能查看本周训练量和进步情况。
+
+- **这周练了多少**　例如周四打开时，只对比本周和上周的周一到周四。切到「近 4 个完整周」可看每周组数和周均值，缺少记录的周不按零组计算。
+- **练到了哪些肌群**　从部位点进主练肌群，查看贡献组数的动作和训练明细。比如一组前斜龙门架 Y 举同时练到前束和中束，肩部总量只算一组。
+- **重量没变，进步了吗**　「渐进超负荷」逐组对照最近两次训练。例如卧推同样用 60 kg 做 3 组，从 9、9、9 次到 10、10、9 次，共多做 2 次。开练时有明确目标，还能看到哪一组差几次。
+- **哪一组刷新了纪录**　分别查看刷新纪录的动作数和指标数。点开估算 1RM 或最佳单组容量，可核对新旧成绩和原始组。首次记录只建立基准，持平不重复计入。
+
+## 备份与跨端迁移
+
+- **三端迁移**　在「我的 → 备份与恢复」导出加密 `.ltbackup`，可在支持此格式的 iPhone、Android 和「举铁有迹」微信小程序 v0.1.6 及以上版本之间迁移。文件和恢复码请分开保管，丢失恢复码后无法解密。
 - **从微信迁入**　先核对差异，再合并缺少的记录。遇到冲突保留本机数据，同一文件重复导入不会重复新增。跨端迁移前请先结束训练、保存计划，进行中的训练和编辑草稿留在原端。
 - **旧文件可继续使用**　App 旧版备份可直接导入。微信旧版 `.tiwx` 请在新版小程序的备份页选择文件，按提示解密后点「转为通用加密备份」，另存新文件和新恢复码。
 
@@ -22,7 +31,7 @@
 
 | 按器械和肌群选动作 | 看清当天的训练安排 | 一次设好递增重量 |
 | :---: | :---: | :---: |
-| ![从 240 个动作中检索和多选](docs/images/v0.0.1/exercise-library.png) | ![训练日的动作顺序与组数](docs/images/v0.0.1/training-day.png) | ![逐组预览 45、50 和 55 kg 的重量安排](docs/images/v0.0.1/progressive-sets.png) |
+| ![检索和多选动作](docs/images/v0.0.1/exercise-library.png) | ![训练日的动作顺序与组数](docs/images/v0.0.1/training-day.png) | ![逐组预览 45、50 和 55 kg 的重量安排](docs/images/v0.0.1/progressive-sets.png) |
 
 - **制定训练计划**　从 4 套入门模板开始，也可以自己安排训练日。301 个动作都有图解和文字要领。可以搜动作名、别名或拼音，再按肌群、器械和动作类型筛选。
 - **少填几次数值**　固定组只填一次重量和次数。需要逐组加重、降重或连续递减时，先看每组的安排，再应用到训练计划。
@@ -50,10 +59,10 @@
 
 ## 核对下载文件
 
-文件名为 `TouchIron-v0.0.6-android.apk`，SHA-256 如下。
+安装包 `TouchIron-v0.0.7-android.apk` 的包名为 `com.touchiron.app.preview`，构建号为 12。请将下载文件的 SHA-256 与以下值核对。
 
 ```text
-8489c2486f1316a84e8cb873a26621bb2f900f2fb4f9bcb8167b74abb412f46f
+3acf285f4a9bbd71d64a24cdfc2f20f0de01ea102e5f331bd3fd5e306336d7f6
 ```
 
 这个仓库仅提供 Android 安装包、校验信息和功能介绍。GitHub 自动生成的 Source code 压缩包只包含本页说明和配图。
