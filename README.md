@@ -2,13 +2,13 @@
 
 做完一组，点一下就能记下成绩并开始休息计时。训练计划、训练记录、饮食和体重保存在手机上。免费、无广告，第一次打开就能开始训练。
 
-**Android 预发布版 v0.0.5**　[下载安装包 · 77.2 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.5/TouchIron-v0.0.5-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.5)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.5/SHA256SUMS.txt)
+**Android 预发布版 v0.0.6**　[下载安装包 · 77.3 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.6/TouchIron-v0.0.6-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.6)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.6/SHA256SUMS.txt)
 
-## v0.0.5 更新
+## v0.0.6 更新
 
-- **给备份加密**　在「我的 → 备份与恢复」选择加密导出。每份文件都有独立恢复码，请和文件分开保存。丢失恢复码后无法解密。
-- **换机时带上个人档案**　加密导出时可勾选个人档案。恢复前先核对差异，合并时保留本机已有档案。未带档案的旧文件覆盖恢复时，也会保留本机档案。
-- **兼容旧文件**　新版 iOS 和 Android 支持互相恢复加密的 `.ltbackup`，仍可读取旧版明文备份。微信小程序使用独立的 `.tiwx` 文件。
+- **三端迁移**　在「我的 → 备份与恢复」导出加密 `.ltbackup`，可在支持此格式的 iPhone、Android 和「举铁有迹」微信小程序 v0.1.6 之间迁移。文件和恢复码请分开保管，丢失恢复码后无法解密。
+- **从微信迁入**　先核对差异，再合并缺少的记录。遇到冲突保留本机数据，同一文件重复导入不会重复新增。跨端迁移前请先结束训练、保存计划，进行中的训练和编辑草稿留在原端。
+- **旧文件可继续使用**　App 旧版备份可直接导入。微信旧版 `.tiwx` 请在新版小程序的备份页选择文件，按提示解密后点「转为通用加密备份」，另存新文件和新恢复码。
 
 ## 训练和记录
 
@@ -50,10 +50,10 @@
 
 ## 核对下载文件
 
-文件名为 `TouchIron-v0.0.5-android.apk`，SHA-256 如下。
+文件名为 `TouchIron-v0.0.6-android.apk`，SHA-256 如下。
 
 ```text
-02f80c6e4e9ac0f1fbe5199f8f3fe90988deacdd72ff48ead11fa2705768e583
+8489c2486f1316a84e8cb873a26621bb2f900f2fb4f9bcb8167b74abb412f46f
 ```
 
 这个仓库仅提供 Android 安装包、校验信息和功能介绍。GitHub 自动生成的 Source code 压缩包只包含本页说明和配图。
