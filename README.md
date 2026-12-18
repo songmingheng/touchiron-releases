@@ -2,9 +2,18 @@
 
 做完一组，点一下就能记下成绩并开始休息计时。训练计划、训练记录、饮食和体重保存在手机上。免费、无广告，第一次打开就能开始训练。
 
-**Android 预发布版 v0.0.8**　[下载安装包 · 77.37 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.8/TouchIron-v0.0.8-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.8)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.8/SHA256SUMS.txt)
+**Android 预发布版 v0.0.11**　[下载安装包 · 54.36 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.11/TouchIron-v0.0.11-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.11)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.11/SHA256SUMS.txt)
 
-## v0.0.8 更新
+## v0.0.11 更新
+
+在训练计划里，点动作图片就能查看大图、发力肌群和动作要领。点动作名称，仍可修改组数、重量和次数。
+
+- 看完图解返回，刚填的目标和正在编辑的超级组轮次都会保留。轮次表里可以点成员名称看图解。
+- 压缩安装包中的原生库，通用 APK 从 v0.0.8 的 77.37 MiB 减至 54.36 MiB。301 张静态图解仍可离线查看。
+
+使用本地动图测试版 v0.0.10 的用户请注意，覆盖更新至本次公开版后将显示静态图解。
+
+## 从训练计划补记
 
 忘了开训练？现在可以直接从计划补记，不用重新取名、逐个添加动作。
 
@@ -69,10 +78,10 @@
 
 ## 核对下载文件
 
-安装包 `TouchIron-v0.0.8-android.apk` 的包名为 `com.touchiron.app.preview`，构建号为 13。请将下载文件的 SHA-256 与以下值核对。
+安装包 `TouchIron-v0.0.11-android.apk` 的包名为 `com.touchiron.app.preview`，构建号为 16，文件大小为 57,005,232 字节。请将下载文件的 SHA-256 与以下值核对。
 
 ```text
-cf3ad7e87806c4899e5557a7eea2fc8674b1d08c47879f72f83f14b02b4709d9
+40f09ae0097df110e161386a4ce1d76a98bee5cfd9097109bcae4084112b0bc9
 ```
 
 这个仓库仅提供 Android 安装包、校验信息和功能介绍。GitHub 自动生成的 Source code 压缩包只包含本页说明和配图。
