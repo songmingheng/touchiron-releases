@@ -2,9 +2,19 @@
 
 做完一组，点一下就能记下成绩并开始休息计时。训练计划、训练记录、饮食和体重保存在手机上。免费、无广告，第一次打开就能开始训练。
 
-**Android 预发布版 v0.0.7**　[下载安装包 · 77.35 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.7/TouchIron-v0.0.7-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.7)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.7/SHA256SUMS.txt)
+**Android 预发布版 v0.0.8**　[下载安装包 · 77.37 MiB](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.8/TouchIron-v0.0.8-android.apk)　·　[查看发布说明](https://github.com/songmingheng/touchiron-releases/releases/tag/v0.0.8)　·　[下载 SHA-256 校验文件](https://github.com/songmingheng/touchiron-releases/releases/download/v0.0.8/SHA256SUMS.txt)
 
-## v0.0.7 更新
+## v0.0.8 更新
+
+忘了开训练？现在可以直接从计划补记，不用重新取名、逐个添加动作。
+
+1. 在「今日」或「训练历史」点「补记一次训练」，再点「从训练计划选择」。
+2. 选择计划中的训练日，自动带入名称、动作、超级组、重量和次数。核对训练日期，时长记不清可以留空。
+3. 按实际情况修改重量和次数，只勾选做过的组。例如计划安排了 4 组卧推，当天完成了 3 组，勾选这 3 组就可以了。
+
+补记只保存勾选的组，不会改动原计划或推进下一训练日。临时安排的训练仍可自由补记。
+
+## 训练分析与个人纪录
 
 打开「训练 → 训练统计」，就能查看本周训练量和进步情况。
 
@@ -59,10 +69,10 @@
 
 ## 核对下载文件
 
-安装包 `TouchIron-v0.0.7-android.apk` 的包名为 `com.touchiron.app.preview`，构建号为 12。请将下载文件的 SHA-256 与以下值核对。
+安装包 `TouchIron-v0.0.8-android.apk` 的包名为 `com.touchiron.app.preview`，构建号为 13。请将下载文件的 SHA-256 与以下值核对。
 
 ```text
-3acf285f4a9bbd71d64a24cdfc2f20f0de01ea102e5f331bd3fd5e306336d7f6
+cf3ad7e87806c4899e5557a7eea2fc8674b1d08c47879f72f83f14b02b4709d9
 ```
 
 这个仓库仅提供 Android 安装包、校验信息和功能介绍。GitHub 自动生成的 Source code 压缩包只包含本页说明和配图。
